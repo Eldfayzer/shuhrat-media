@@ -1,2 +1,3 @@
 # shuhrat-media
-Video files for scheduled Şuhrat reels
+
+Готовые ролики для отложенной публикации через Buffer (Şuhrat | pul haqida). Имя файла: ДАТА_КОД.mp4 по контент-плану.
